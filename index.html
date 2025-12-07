@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Privacy Policy - BNV2ray</title>
+    <style>
+        body { font-family: Roboto, Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #333; }
+        h1, h2, h3 { color: #1a73e8; }
+        ul, ol { margin-bottom: 16px; }
+        p { margin-bottom: 12px; }
+        blockquote { background: #f5f5f5; padding: 12px 16px; border-left: 4px solid #1a73e8; margin: 16px 0; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+        th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
+        th { background-color: #f8f9fa; }
+        code { background: #f1f1f1; padding: 2px 4px; border-radius: 3px; }
+        a { color: #1a73e8; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<h1>Privacy Policy for BNV2ray</h1>
+<p><strong>Last Updated:</strong> December 7, 2025</p>
+<p><strong>Developer:</strong> BNeoTech</p>
+<p><strong>Contact:</strong> <a href="mailto:bneotech.id@gmail.com">bneotech.id@gmail.com</a></p>
+
+<h2>1. Introduction</h2>
+<p>BNV2ray ("the App") is an open-source proxy/VPN client that allows you to manage your private network connections. We respect your privacy and <strong>do not collect any personal data</strong>. This policy explains how permissions and third-party services are used.</p>
+
+<h2>2. Data Collection</h2>
+
+<h3>A. No Personal Data Collected</h3>
+<p>We <strong>do not access, store, or transmit</strong> any of the following:</p>
+<ul>
+    <li>Name, email, or user identity</li>
+    <li>GPS or precise location data</li>
+    <li>Network traffic content or browsing history</li>
+    <li>Financial or payment information</li>
+</ul>
+
+<h3>B. Permissions & Their Purpose</h3>
+<table>
+    <thead>
+    <tr><th>Permission</th><th>Purpose</th></tr>
+    </thead>
+    <tbody>
+    <tr><td><code>INTERNET</code></td><td>Connect to your self-managed proxy/VPN server</td></tr>
+    <tr><td><code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code></td><td>Manage network configuration for the proxy service</td></tr>
+    <tr><td><code>FOREGROUND_SERVICE*</code></td><td>Keep the tunneling service running in the foreground</td></tr>
+    <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show connection status notifications</td></tr>
+    <tr><td><code>WAKE_LOCK</code></td><td>Prevent device sleep during active connection</td></tr>
+    <tr><td><code>CAMERA</code></td><td>Scan QR code for configuration (<strong>processed locally, never sent</strong>)</td></tr>
+    <tr>
+        <td><code>QUERY_ALL_PACKAGES</code></td>
+        <td>Used to list all installed apps so users can <strong>select specific apps to route through the VPN/proxy</strong> (split tunneling). This permission is only used to read package names; <strong>no app data or usage behavior is accessed or transmitted</strong>.</td>
+    </tr>
+    <tr><td><code>NEARBY_WIFI_DEVICES</code></td><td>Enable peer-to-peer WiFi Direct connections</td></tr>
+    <tr>
+        <td><code>ACCESS_FINE_LOCATION</code> (max SDK 32) &amp; <code>ACCESS_BACKGROUND_LOCATION</code></td>
+        <td><strong>Required by Android OS for WiFi Direct</strong>. Starting from Android 10, the system mandates location permission for WiFi scanning—even if the app does not use location. <strong>We do not access, store, or transmit any location data.</strong></td>
+    </tr>
+    </tbody>
+</table>
+
+<blockquote>
+    <p><strong>Why do we declare location permissions?</strong><br>
+        Android links WiFi MAC address scanning to potential location tracking. To use <strong>WiFi Direct (peer-to-peer)</strong>, the OS forces apps to request location permission—even though we <strong>never use GPS or network-based location</strong>. All operations remain <strong>on-device and local</strong>.</p>
+</blockquote>
+
+<blockquote>
+    <p><strong>Why do we use <code>QUERY_ALL_PACKAGES</code>?</strong><br>
+        Starting from Android 11, apps cannot see all installed packages without this permission. We require it <strong>only to display a list of apps for split tunneling</strong>. No app data, content, or usage patterns are read or sent.</p>
+</blockquote>
+
+<h2>3. Third-Party Services</h2>
+
+<h3>RevenueCat</h3>
+<ul>
+    <li>Used to manage in-app purchases (IAP) and subscriptions.</li>
+    <li>May collect:
+        <ul>
+            <li>Anonymous device identifiers</li>
+            <li>Purchase tokens from Google Play</li>
+            <li>Subscription status (active/expired)</li>
+        </ul>
+    </li>
+    <li><strong>We do not receive your financial or personal data.</strong></li>
+    <li>RevenueCat does not sell user data.</li>
+    <li><a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></li>
+</ul>
+
+<h3>Google Mobile Ads SDK</h3>
+<ul>
+    <li>Used to display ads.</li>
+    <li>May collect limited advertising identifiers.</li>
+    <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
+</ul>
+
+<h3>ML Kit (Firebase)</h3>
+<ul>
+    <li>Used <strong>offline only</strong> for QR code scanning.</li>
+    <li><strong>No data is sent to any server.</strong></li>
+</ul>
+
+<h2>4. Data Security</h2>
+<p>Since <strong>no personal data is collected</strong>, there is no risk of data breach. All network traffic is fully controlled by you.</p>
+
+<h2>5. Children’s Privacy</h2>
+<p>BNV2ray is <strong>not intended for children under 13</strong>.</p>
+
+<h2>6. Policy Updates</h2>
+<p>We may update this policy. The latest version will always be available via the Play Store listing.</p>
+
+<h2>7. Contact</h2>
+<p>Questions? Email us at: <a href="mailto:bneotech.id@gmail.com">bneotech.id@gmail.com</a></p>
+
+<blockquote>
+    <p><strong>Important Notice</strong>:<br>
+        - BNV2ray is a <strong>client application</strong>, <strong>not a proxy service provider</strong>.<br>
+        - You <strong>fully control the destination server</strong>.<br>
+        - We <strong>have no access to your traffic, logs, or content</strong>.</p>
+</blockquote>
+
+</body>
+</html>
