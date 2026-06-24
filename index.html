@@ -1,125 +1,366 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Privacy Policy - BNV2ray</title>
-    <style>
-        body { font-family: Roboto, Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #333; }
-        h1, h2, h3 { color: #1a73e8; }
-        ul, ol { margin-bottom: 16px; }
-        p { margin-bottom: 12px; }
-        blockquote { background: #f5f5f5; padding: 12px 16px; border-left: 4px solid #1a73e8; margin: 16px 0; }
-        table { width: 100%; border-collapse: collapse; margin: 16px 0; }
-        th, td { text-align: left; padding: 8px; border-bottom: 1px solid #ddd; }
-        th { background-color: #f8f9fa; }
-        code { background: #f1f1f1; padding: 2px 4px; border-radius: 3px; }
-        a { color: #1a73e8; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — BNV2ray</title>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<h1>Privacy Policy for BNV2ray</h1>
-<p><strong>Last Updated:</strong> December 7, 2025</p>
-<p><strong>Developer:</strong> BNeoTech</p>
-<p><strong>Contact:</strong> <a href="mailto:bneotech.id@gmail.com">bneotech.id@gmail.com</a></p>
+  <!-- ═══ HERO ═══ -->
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-icon">◈</div>
+      <h1>Privacy Policy</h1>
+      <p class="tagline">BNV2ray — Your connection, your rules.</p>
+      <div class="meta-row">
+        <span>Effective June 25, 2026</span>
+      </div>
+    </div>
+  </header>
 
-<h2>1. Introduction</h2>
-<p>BNV2ray ("the App") is an open-source proxy/VPN client that allows you to manage your private network connections. We respect your privacy and <strong>do not collect any personal data</strong>. This policy explains how permissions and third-party services are used.</p>
+  <div class="container">
 
-<h2>2. Data Collection</h2>
+    <!-- ═══ NOTICE BANNER ═══ -->
+    <div class="notice-banner">
+      <div class="icon">!</div>
+      <p>
+        <strong>BNV2ray is a client, not a service.</strong> We do not operate VPN or proxy servers. 
+        You fully control your destination. We have no access to your traffic, logs, or content.
+      </p>
+    </div>
 
-<h3>A. No Personal Data Collected</h3>
-<p>We <strong>do not access, store, or transmit</strong> any of the following:</p>
-<ul>
-    <li>Name, email, or user identity</li>
-    <li>GPS or precise location data</li>
-    <li>Network traffic content or browsing history</li>
-    <li>Financial or payment information</li>
-</ul>
+    <!-- ═══ DISCLAIMER: THIRD-PARTY SERVERS ═══ -->
+    <section class="section">
+      <div class="disclaimer-card">
+        <div class="disclaimer-icon">!</div>
+        <h2>Third-Party V2Ray Server Configurations</h2>
+        <p>
+          BNV2ray may display a list of <strong>V2Ray servers and proxy configurations</strong> 
+          sourced from publicly accessible community channels. 
+          <strong>These servers are crowdsourced, unverified, and not owned, operated, or endorsed by BNV2ray.</strong>
+        </p>
+        <p>
+          We <strong>cannot guarantee the security, integrity, or privacy</strong> of third-party servers. 
+          They may be monitored, logged, or controlled by unknown parties. 
+          Connecting through a public server carries inherent risk.
+        </p>
+        <p>
+          <strong>Our recommendation:</strong> Use a server you own or privately rent. 
+          The safest connection is the one only you control.
+        </p>
+        <p>
+          Third-party configs are <strong>not a Pro subscription feature</strong> — 
+          they are available to all users as a testing convenience. 
+          You assume full risk when connecting to any server not under your direct control.
+        </p>
+      </div>
+    </section>
 
-<h3>B. Permissions & Their Purpose</h3>
-<table>
-    <thead>
-    <tr><th>Permission</th><th>Purpose</th></tr>
-    </thead>
-    <tbody>
-    <tr><td><code>INTERNET</code></td><td>Connect to your self-managed proxy/VPN server</td></tr>
-    <tr><td><code>ACCESS_NETWORK_STATE</code>, <code>CHANGE_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code></td><td>Manage network configuration for the proxy service</td></tr>
-    <tr><td><code>FOREGROUND_SERVICE*</code></td><td>Keep the tunneling service running in the foreground</td></tr>
-    <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show connection status notifications</td></tr>
-    <tr><td><code>WAKE_LOCK</code></td><td>Prevent device sleep during active connection</td></tr>
-    <tr><td><code>CAMERA</code></td><td>Scan QR code for configuration (<strong>processed locally, never sent</strong>)</td></tr>
-    <tr>
-        <td><code>QUERY_ALL_PACKAGES</code></td>
-        <td>Used to list all installed apps so users can <strong>select specific apps to route through the VPN/proxy</strong> (split tunneling). This permission is only used to read package names; <strong>no app data or usage behavior is accessed or transmitted</strong>.</td>
-    </tr>
-    <tr><td><code>NEARBY_WIFI_DEVICES</code></td><td>Enable peer-to-peer WiFi Direct connections</td></tr>
-    <tr>
-        <td><code>ACCESS_FINE_LOCATION</code> (max SDK 32)</td>
-        <td><strong>Required by Android OS for WiFi Direct</strong>. System mandates location permission for WiFi scanning—even if the app does not use location. <strong>We do not access, store, or transmit any location data.</strong></td>
-    </tr>
-    </tbody>
-</table>
+    <!-- ═══ 1. OVERVIEW ═══ -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">1</span>
+        <h2 class="section-title">Overview</h2>
+      </div>
+      <div class="card">
+        <p>
+          BNV2ray is a network utility for routing your connection through a server 
+          <strong>you own or subscribe to</strong>. 
+          We built it with privacy as a core principle: 
+          <strong>we do not collect, store, or transmit any personal data</strong>.
+        </p>
+        <p>
+          This policy explains permissions, third-party integrations, and data handling 
+          so you stay informed.
+        </p>
 
-<blockquote>
-    <p><strong>Why do we declare location permissions?</strong><br>
-        Android links WiFi MAC address scanning to potential location tracking. To use <strong>WiFi Direct (peer-to-peer)</strong>, the OS forces apps to request location permission—even though we <strong>never use GPS or network-based location</strong>. All operations remain <strong>on-device and local</strong>.</p>
-</blockquote>
-
-<blockquote>
-    <p><strong>Why do we use <code>QUERY_ALL_PACKAGES</code>?</strong><br>
-        Starting from Android 11, apps cannot see all installed packages without this permission. We require it <strong>only to display a list of apps for split tunneling</strong>. No app data, content, or usage patterns are read or sent.</p>
-</blockquote>
-
-<h2>3. Third-Party Services</h2>
-
-<h3>RevenueCat</h3>
-<ul>
-    <li>Used to manage in-app purchases (IAP) and subscriptions.</li>
-    <li>May collect:
-        <ul>
-            <li>Anonymous device identifiers</li>
-            <li>Purchase tokens from Google Play</li>
-            <li>Subscription status (active/expired)</li>
+        <h3>At a Glance</h3>
+        <ul class="checklist">
+          <li>No account registration required</li>
+          <li>No personal data collected or stored</li>
+          <li>Your configs stay on-device</li>
+          <li>QR scanning works entirely offline</li>
+          <li>Ads & purchases via trusted third parties</li>
         </ul>
-    </li>
-    <li><strong>We do not receive your financial or personal data.</strong></li>
-    <li>RevenueCat does not sell user data.</li>
-    <li><a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></li>
-</ul>
+      </div>
+    </section>
 
-<h3>Google Mobile Ads SDK</h3>
-<ul>
-    <li>Used to display ads.</li>
-    <li>May collect limited advertising identifiers.</li>
-    <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
-</ul>
+    <!-- ═══ 2. DATA COLLECTION ═══ -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">2</span>
+        <h2 class="section-title">Data Collection & Storage</h2>
+      </div>
+      <div class="card">
+        <h3>What We DO NOT Collect</h3>
+        <p>BNV2ray does <strong>not</strong> access, collect, store, or share:</p>
+        <ul>
+          <li>Personal identifiers — name, email, phone number</li>
+          <li>Account credentials or authentication data</li>
+          <li>Location data — GPS, cell tower, Wi-Fi triangulation</li>
+          <li>Contacts, calendar, or call logs</li>
+          <li>Photos, media, or files from device storage</li>
+          <li>Network traffic content or browsing history</li>
+          <li>Financial or payment information</li>
+          <li>Device identifiers — IMEI, MAC address, serial number</li>
+        </ul>
 
-<h3>ML Kit (Firebase)</h3>
-<ul>
-    <li>Used <strong>offline only</strong> for QR code scanning.</li>
-    <li><strong>No data is sent to any server.</strong></li>
-</ul>
+        <h3>What IS Stored Locally</h3>
+        <p>
+          Your <strong>configuration preferences</strong> — server addresses, ports, theme, 
+          app settings — are saved exclusively on-device. 
+          This data <strong>never leaves your device</strong> and is removed on uninstall.
+        </p>
+      </div>
+    </section>
 
-<h2>4. Data Security</h2>
-<p>Since <strong>no personal data is collected</strong>, there is no risk of data breach. All network traffic is fully controlled by you.</p>
+    <!-- ═══ 3. APP PERMISSIONS ═══ -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">3</span>
+        <h2 class="section-title">App Permissions</h2>
+      </div>
+      <div class="card">
+        <p>Every permission BNV2ray requests — and exactly why:</p>
 
-<h2>5. Children’s Privacy</h2>
-<p>BNV2ray is <strong>not intended for children under 13</strong>.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Permission</th><th>Purpose</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>INTERNET</td>
+                <td>Establishes and maintains your VPN/proxy tunnel — core functionality.</td>
+              </tr>
+              <tr>
+                <td>ACCESS_NETWORK_STATE<br>CHANGE_NETWORK_STATE<br>ACCESS_WIFI_STATE<br>CHANGE_WIFI_STATE</td>
+                <td>Monitors network transitions (Wi-Fi ↔ mobile data) to keep your connection alive.</td>
+              </tr>
+              <tr>
+                <td>FOREGROUND_SERVICE</td>
+                <td>Keeps the tunnel running with a persistent notification in background.</td>
+              </tr>
+              <tr>
+                <td>POST_NOTIFICATIONS</td>
+                <td>Shows connection status and speed in real-time.</td>
+              </tr>
+              <tr>
+                <td>WAKE_LOCK</td>
+                <td>Prevents device sleep during active sessions to avoid disconnects.</td>
+              </tr>
 
-<h2>6. Policy Updates</h2>
-<p>We may update this policy. The latest version will always be available via the Play Store listing.</p>
+              <tr>
+                <td>CAMERA</td>
+                <td>Scans QR codes to import configs. <strong>On-device only — nothing uploaded.</strong></td>
+              </tr>
+              <tr>
+                <td>QUERY_ALL_PACKAGES</td>
+                <td>Lists apps for split tunneling. <strong>Only package names are read — no app data accessed.</strong></td>
+              </tr>
+              <tr>
+                <td>NEARBY_WIFI_DEVICES</td>
+                <td>Enables Wi‑Fi Direct for peer-to-peer tethering.</td>
+              </tr>
+              <tr>
+                <td>ACCESS_FINE_LOCATION<br><small>(Android 12 & below)</small></td>
+                <td>Required by Android OS for Wi‑Fi Direct peer scanning. <strong>We never access GPS or location data.</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-<h2>7. Contact</h2>
-<p>Questions? Email us at: <a href="mailto:bneotech.id@gmail.com">bneotech.id@gmail.com</a></p>
+        <div class="info-box info-box-amber">
+          <strong>Why Location Permission?</strong><br>
+          Android mandates it for Wi‑Fi scanning because MAC addresses could theoretically indicate location. 
+          BNV2ray uses this solely for Wi‑Fi Direct discovery. No location data is ever read, stored, or transmitted.
+        </div>
+      </div>
+    </section>
 
-<blockquote>
-    <p><strong>Important Notice</strong>:<br>
-        - BNV2ray is a <strong>client application</strong>, <strong>not a proxy service provider</strong>.<br>
-        - You <strong>fully control the destination server</strong>.<br>
-        - We <strong>have no access to your traffic, logs, or content</strong>.</p>
-</blockquote>
+    <!-- ═══ 4. THIRD-PARTY SERVICES ═══ -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">4</span>
+        <h2 class="section-title">Third-Party Services</h2>
+      </div>
+      <div class="card">
+        <p>
+          To support development and optional premium features, BNV2ray integrates these services. 
+          Each operates under its own privacy policy:
+        </p>
+
+        <div class="service-grid">
+          <div class="service-item">
+            <div class="svc-icon">🛒</div>
+            <h4>RevenueCat</h4>
+            <p>Manages in-app purchases & subscriptions.</p>
+            <ul>
+              <li>Anonymous app user ID</li>
+              <li>Google Play purchase tokens</li>
+              <li>Subscription status</li>
+            </ul>
+            <p><small>We never receive your payment details.</small></p>
+            <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy →</a>
+          </div>
+
+          <div class="service-item">
+            <div class="svc-icon">📢</div>
+            <h4>Google AdMob</h4>
+            <p>Displays ads in the free version.</p>
+            <ul>
+              <li>Advertising ID (resettable)</li>
+              <li>Device type, OS, IP address</li>
+              <li>Ad interaction data</li>
+            </ul>
+            <p><small>GDPR consent form shown where required.</small></p>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy →</a>
+          </div>
+
+          <div class="service-item">
+            <div class="svc-icon">📷</div>
+            <h4>Google ML Kit</h4>
+            <p>Offline QR/barcode scanning.</p>
+            <p><strong>No image data sent to any server.</strong></p>
+            <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">ML Kit Terms →</a>
+          </div>
+
+          <div class="service-item">
+            <div class="svc-icon">🔄</div>
+            <h4>In‑App Update</h4>
+            <p>Checks Google Play for newer versions.</p>
+            <p><small>No BNV2ray-specific data transmitted.</small></p>
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Play Services Privacy →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 5. SECURITY ═══ -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">5</span>
+        <h2 class="section-title">Data Security</h2>
+      </div>
+      <div class="card">
+        <p>
+          Because BNV2ray <strong>collects no personal data</strong> on external servers, 
+          there is no centralized database to breach. 
+          Your configs live in the app's private sandbox, inaccessible to other apps.
+        </p>
+        <ul>
+          <li>No accounts or passwords to leak</li>
+          <li>No cloud storage of your server configs</li>
+          <li>Traffic encrypted by the protocol you configure</li>
+        </ul>
+        <p>
+          You are responsible for your server's security. 
+          Use strong encryption and keep credentials private.
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══ 6. CHILDREN ═══ -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">6</span>
+        <h2 class="section-title">Children's Privacy</h2>
+      </div>
+      <div class="card">
+        <p>
+          BNV2ray is a network utility <strong>not intended for children under 13</strong>. 
+          We do not knowingly collect any data from children. 
+          Parents who believe their child provided personal information should contact us immediately.
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══ 7. YOUR CONTROLS ═══ -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">7</span>
+        <h2 class="section-title">Your Privacy Controls</h2>
+      </div>
+      <div class="card">
+        <h3>Ad Consent Management</h3>
+        <p>
+          For users in EEA, UK, and regions where required, BNV2ray displays a <strong>Google consent form</strong> 
+          before loading any ads. You can re-open this form at any time through 
+          <strong>Settings → Privacy Policy</strong> within the app, which launches Google's 
+          official consent management dialog where you can review or withdraw your ad choices.
+        </p>
+
+        <h3>Other Controls</h3>
+        <p>The following controls are available through your Android device:</p>
+        <ul>
+          <li><strong>Reset Advertising ID:</strong> Android Settings → Google → Ads → Reset advertising ID</li>
+          <li><strong>Manage App Permissions:</strong> Android Settings → Apps → BNV2ray → Permissions</li>
+          <li><strong>Delete Local Data:</strong> Android Settings → Apps → BNV2ray → Clear storage, or uninstall the app</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══ 8. POLICY UPDATES ═══ -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">8</span>
+        <h2 class="section-title">Changes to This Policy</h2>
+      </div>
+      <div class="card">
+        <p>
+          We may update this policy to reflect app changes, legal requirements, 
+          or third-party updates. The latest version is always linked from our 
+          Google Play Store listing. Significant changes are noted in update logs.
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══ 9. CONTACT ═══ -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">9</span>
+        <h2 class="section-title">Contact</h2>
+      </div>
+      <div class="card">
+        <p>
+          If you have questions about this Privacy Policy, need clarification on how 
+          BNV2ray handles data, or wish to report a concern, please reach out via email. 
+          We value your privacy and will address your inquiry as best we can.
+        </p>
+        <div style="margin-top: 20px; padding: 20px 24px; background: var(--paper-alt); border-radius: var(--radius-sm); border: 1px solid var(--border-light);">
+          <p style="font-size: 0.95rem; margin-bottom: 6px; color: var(--ink-muted);">Developer</p>
+          <p style="font-size: 1.05rem; font-weight: 600; margin-bottom: 12px;">BNeoTech</p>
+          <p style="font-size: 0.95rem; margin-bottom: 6px; color: var(--ink-muted);">Email</p>
+          <p style="font-size: 1.05rem;">
+            <a href="mailto:bneotech.id@gmail.com" style="font-weight: 600;">bneotech.id@gmail.com</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="footer">
+      <p>&copy; 2026 BNeoTech &middot; BNV2ray — VPN/Proxy Client</p>
+    </footer>
+
+  </div>
+
+  <!-- ═══ ANIMATION ON SCROLL ═══ -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-in');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.section').forEach(section => {
+      observer.observe(section);
+    });
+  </script>
 
 </body>
 </html>
